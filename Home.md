@@ -1,3 +1,1 @@
-Welcome to the liveemu wiki!
-
-***
+Go to : [Gitlab Wiki](https://gitlab.com/MazingR/liveemu/wikis/home)
